@@ -1,3 +1,3 @@
-# Registro 2027
+# Registro de candidaturas 2027
 
-Página de trabajo con acceso por clave. El contenido está cifrado.
+Página de trabajo. El contenido está cifrado y se abre con el enlace completo.
